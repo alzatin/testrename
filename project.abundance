@@ -1071,8 +1071,8 @@
     },
     {
       "atomType": "Code",
-      "x": 0.2608,
-      "y": 0.7589,
+      "x": 0.2581,
+      "y": 0.7857,
       "uniqueID": "id-2618",
       "ioValues": [
         {
@@ -1093,8 +1093,8 @@
         },
         {
           "name": "color",
-          "ioValue": "#5B9BD5",
-          "currentEquation": "#5B9BD5"
+          "ioValue": "#ffffff",
+          "currentEquation": "#ffffff"
         },
         {
           "name": "addFillet",
