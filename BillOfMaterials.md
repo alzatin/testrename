@@ -2,4 +2,41 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Total: |0|$0.00| |
+|E27 lamp socket (example price)|1|$4.50||
+|E27 LED bulb (no price yet)|1|$0.00||
+|Lamp cord with plug, 2 m (example price)|1|$8.00||
+|4 x 40 mm wood screw (example price)|4|$0.40||
+|Total: |7|$12.90| |
+
+## Cut from 12 mm MDF
+|Part|Number Needed|
+|----|----------|
+|Post|4|
+
+## Cut from 18 mm plywood
+|Part|Number Needed|
+|----|----------|
+|Base|1|
+|Top with vent|1|
+|Drilling jig (not shown in the model)|1|
+
+## Cut from 3 mm acrylic
+|Part|Number Needed|
+|----|----------|
+|Shade panel|4|
+
+## Cut from Linen
+|Part|Number Needed|
+|----|----------|
+|Dust cover side (not shown in the model)|4|
+
+## Print in PETG
+|Part|Number Needed|
+|----|----------|
+|Socket holder|1|
+|Cable clip|1|
+
+## Print in TPU
+|Part|Number Needed|
+|----|----------|
+|Foot|4|

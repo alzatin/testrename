@@ -6,8 +6,6 @@
 
 ## Inputs
 
-- **Length** (number)
-- **Thickness** (number)
 - **Height** (number)
 
 
