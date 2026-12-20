@@ -30,11 +30,21 @@
 |----|----------|
 |Dust cover side (not shown in the model)|4|
 
+## Print
+|Part|Number Needed|
+|----|----------|
+|Test Circle 2 (not shown in the model)|2|
+
 ## Print in PETG
 |Part|Number Needed|
 |----|----------|
 |Socket holder|1|
 |Cable clip|1|
+
+## Print in Plastic
+|Part|Number Needed|
+|----|----------|
+|Test Circle (not shown in the model)|2|
 
 ## Print in TPU
 |Part|Number Needed|
