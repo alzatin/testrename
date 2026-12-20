@@ -27,7 +27,7 @@
     {
       "atomType": "Input",
       "x": 0.0181,
-      "y": 0.2411,
+      "y": 0.1096,
       "uniqueID": "id-2444",
       "name": "Height",
       "type": "number",
@@ -1324,8 +1324,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 10,
-                  "currentEquation": "10"
+                  "ioValue": 10
                 }
               ]
             },
@@ -1825,8 +1824,7 @@
                 },
                 {
                   "name": "y length",
-                  "ioValue": 10,
-                  "currentEquation": "10"
+                  "ioValue": 10
                 }
               ]
             },
@@ -3533,18 +3531,9 @@
                 0,
                 -1
               ]
-            },
-            {
-              "downwardFaceIndex": 4,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                -1
-              ]
             }
           ],
-          "orientationsForHashed": 3
+          "orientationsForHashed": 2
         },
         {
           "atomType": "CutLayout",
@@ -3559,13 +3548,11 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 2000,
-              "currentEquation": "2000"
+              "ioValue": 2000
             },
             {
               "name": "Sheet Height",
-              "ioValue": 1000,
-              "currentEquation": "1000"
+              "ioValue": 1000
             },
             {
               "name": "Part Padding",
@@ -3586,29 +3573,30 @@
                 "id": 0,
                 "rotate": 0,
                 "translate": {
-                  "x": 1000,
-                  "y": 500
+                  "x": 115.5,
+                  "y": 115.5
                 }
               },
               {
                 "id": 1,
-                "rotate": 0,
+                "rotate": 180,
                 "translate": {
-                  "x": 1000,
-                  "y": 500
+                  "x": 115.5,
+                  "y": 346.5
                 }
               },
               {
                 "id": 2,
-                "rotate": 0,
+                "rotate": 180,
                 "translate": {
-                  "x": 1000,
-                  "y": 500
+                  "x": 35.5,
+                  "y": 517.5
                 }
               }
             ]
           ],
-          "placementsVersion": 2
+          "placementsVersion": 2,
+          "placedParts": "[[\"Base\"],[\"Top with vent\"],[\"Drilling jig\"]]"
         },
         {
           "atomType": "Gcode",
