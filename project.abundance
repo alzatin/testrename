@@ -35,8 +35,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4162,
-      "y": 0.1404,
+      "x": 0.4112,
+      "y": 0.1333,
       "uniqueID": "id-2785",
       "name": "Frame",
       "ioValues": [
@@ -885,8 +885,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4135,
-      "y": 0.2808,
+      "x": 0.4112,
+      "y": 0.2889,
       "uniqueID": "id-2935",
       "name": "Shade",
       "ioValues": [
@@ -1262,8 +1262,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4095,
-      "y": 0.6027,
+      "x": 0.4112,
+      "y": 0.6,
       "uniqueID": "id-3002",
       "name": "Feet",
       "topLevel": false,
@@ -2594,8 +2594,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4149,
-      "y": 0.4349,
+      "x": 0.4112,
+      "y": 0.4444,
       "uniqueID": "id-3241",
       "name": "Screws",
       "ioValues": [
@@ -3347,8 +3347,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2878,
-          "y": 0.1678,
+          "x": 0.2899,
+          "y": 0.1507,
           "uniqueID": "id-3381",
           "name": "Pick 12 mm MDF",
           "ioValues": [
@@ -3648,8 +3648,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.27,
-          "y": 0.48,
+          "x": 0.2709,
+          "y": 0.4966,
           "uniqueID": "id-3425",
           "name": "Pick 3 mm acrylic",
           "ioValues": [
