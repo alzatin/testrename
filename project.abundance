@@ -885,8 +885,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4112,
-      "y": 0.2889,
+      "x": 0.4135,
+      "y": 0.2808,
       "uniqueID": "id-2935",
       "name": "Shade",
       "ioValues": [
@@ -1262,8 +1262,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4112,
-      "y": 0.6,
+      "x": 0.4095,
+      "y": 0.6027,
       "uniqueID": "id-3002",
       "name": "Feet",
       "topLevel": false,
@@ -2594,8 +2594,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4135,
-      "y": 0.4384,
+      "x": 0.4149,
+      "y": 0.4349,
       "uniqueID": "id-3241",
       "name": "Screws",
       "ioValues": [
@@ -3347,8 +3347,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2905,
-          "y": 0.161,
+          "x": 0.2878,
+          "y": 0.1678,
           "uniqueID": "id-3381",
           "name": "Pick 12 mm MDF",
           "ioValues": [
@@ -3531,9 +3531,18 @@
                 0,
                 -1
               ]
+            },
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
             }
           ],
-          "orientationsForHashed": 2
+          "orientationsForHashed": 3
         },
         {
           "atomType": "CutLayout",
