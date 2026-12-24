@@ -26,8 +26,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0184,
-      "y": 0.1096,
+      "x": 0.0176,
+      "y": 0.1912,
       "uniqueID": "id-2444",
       "name": "Height",
       "type": "number",
@@ -61,8 +61,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0181,
-          "y": 0.1096,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": "id-2789",
           "name": "Height",
           "type": "number",
@@ -418,8 +418,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0181,
-              "y": 0.1096,
+              "x": 0.0176,
+              "y": 0.1065,
               "uniqueID": "id-2853",
               "name": "Height",
               "type": "number",
@@ -453,8 +453,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0181,
-                  "y": 0.1096,
+                  "x": 0.0176,
+                  "y": 0.1065,
                   "uniqueID": "id-2860",
                   "name": "Height",
                   "type": "number",
@@ -911,8 +911,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0181,
-          "y": 0.1096,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": "id-2939",
           "name": "Height",
           "type": "number",
@@ -946,8 +946,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0181,
-              "y": 0.1096,
+              "x": 0.0176,
+              "y": 0.1065,
               "uniqueID": "id-2946",
               "name": "Height",
               "type": "number",
@@ -2620,8 +2620,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0181,
-          "y": 0.1096,
+          "x": 0.0176,
+          "y": 0.1065,
           "uniqueID": "id-3245",
           "name": "Height",
           "type": "number",
@@ -3716,7 +3716,24 @@
             ]
           ],
           "placementsVersion": 2,
-          "placedParts": "[[\"Base\"],[\"Top with vent\"],[\"Drilling jig\"]]"
+          "placedParts": "[[\"Base\"],[\"Top with vent\"],[\"Drilling jig\"]]",
+          "placedSizes": [
+            [
+              220,
+              220,
+              48400
+            ],
+            [
+              220,
+              220,
+              48400
+            ],
+            [
+              60,
+              100,
+              6000
+            ]
+          ]
         },
         {
           "atomType": "Gcode",
