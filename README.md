@@ -7,6 +7,7 @@
 ## Inputs
 
 - **Height** (number)
+- **Input** (number)
 
 
 

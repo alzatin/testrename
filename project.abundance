@@ -8,6 +8,10 @@
     {
       "name": "Height",
       "ioValue": 300
+    },
+    {
+      "name": "Input",
+      "ioValue": 10
     }
   ],
   "topLevel": true,
@@ -27,7 +31,7 @@
     {
       "atomType": "Input",
       "x": 0.0176,
-      "y": 0.1912,
+      "y": 0.1065,
       "uniqueID": "id-2444",
       "name": "Height",
       "type": "number",
@@ -208,7 +212,7 @@
               "ap2ID": "id-2794"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -388,7 +392,7 @@
               "ap2ID": "id-2819"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -581,7 +585,7 @@
                   "ap2ID": "id-2858"
                 }
               ],
-              "fileTypeVersion": 1
+              "fileTypeVersion": 1.1
             },
             {
               "atomType": "Move",
@@ -764,7 +768,7 @@
               "ap2ID": "id-2851"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -881,7 +885,7 @@
           "ap2ID": "id-2787"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -1075,7 +1079,7 @@
               "ap2ID": "id-2944"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -1258,12 +1262,12 @@
           "ap2ID": "id-2937"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
-      "x": 0.4112,
-      "y": 0.6,
+      "x": 0.412,
+      "y": 0.584,
       "uniqueID": "id-3002",
       "name": "Feet",
       "topLevel": false,
@@ -1416,7 +1420,7 @@
               "ap2ID": "id-3008"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -1594,7 +1598,7 @@
           "ap2ID": "id-3004"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -1790,7 +1794,7 @@
               "ap2ID": "id-3068"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -1932,7 +1936,7 @@
               "ap2ID": "id-3099"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -2034,7 +2038,7 @@
           "ap2ID": "id-3064"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -2170,7 +2174,7 @@
               "ap2ID": "id-3146"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -2305,7 +2309,7 @@
               "ap2ID": "id-3167"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -2450,7 +2454,7 @@
               "ap2ID": "id-3191"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -2590,7 +2594,7 @@
           "ap2ID": "id-3142"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -2741,7 +2745,7 @@
               "ap2ID": "id-3250"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Move",
@@ -2920,7 +2924,7 @@
           "ap2ID": "id-3243"
         }
       ],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Molecule",
@@ -3042,7 +3046,7 @@
               "ap2ID": "id-3307"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -3165,7 +3169,7 @@
               "ap2ID": "id-3325"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         },
         {
           "atomType": "Molecule",
@@ -3395,11 +3399,11 @@
               "ap2ID": "id-3347"
             }
           ],
-          "fileTypeVersion": 1
+          "fileTypeVersion": 1.1
         }
       ],
       "allConnectors": [],
-      "fileTypeVersion": 1
+      "fileTypeVersion": 1.1
     },
     {
       "atomType": "Assembly",
@@ -4234,7 +4238,7 @@
           "ap2ID": "id-4663"
         }
       ],
-      "fileTypeVersion": 1,
+      "fileTypeVersion": 1.1,
       "isFabrication": true,
       "chains": [
         {
@@ -4315,6 +4319,13 @@
           "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-4660\",\"name\":\"Pick Print, no material\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Print\",\"material\":\"\"},[\"id-4663\"],[\"id-3378\"]],[{\"atomType\":\"Export\",\"uniqueID\":\"id-4663\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"File Type\",\"ioValue\":\"STEP\",\"currentEquation\":\"STEP\"},{\"name\":\"Resolution (dpi)\",\"ioValue\":96},{\"name\":\"STL Tolerance\",\"ioValue\":0.05},{\"name\":\"Part Name\",\"ioValue\":\"Print parts\",\"currentEquation\":\"Print parts\"}],\"type\":null,\"resolution\":96,\"importIndex\":0,\"partName\":\"Print parts\"},[],[\"id-4660\"]]]"
         }
       ]
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0176,
+      "y": 0.2538,
+      "uniqueID": "id-5275",
+      "options": []
     }
   ],
   "allConnectors": [
@@ -4370,6 +4381,6 @@
     }
   ],
   "unitsKey": "MM",
-  "fileTypeVersion": 1,
-  "filetypeVersion": 1
+  "fileTypeVersion": 1.1,
+  "filetypeVersion": 1.1
 }
