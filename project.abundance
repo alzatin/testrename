@@ -30,8 +30,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.1065,
+      "x": 0.0179,
+      "y": 0.1082,
       "uniqueID": "id-2444",
       "name": "Height",
       "type": "number",
@@ -65,8 +65,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0179,
+          "y": 0.1082,
           "uniqueID": "id-2789",
           "name": "Height",
           "type": "number",
@@ -422,8 +422,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-2853",
               "name": "Height",
               "type": "number",
@@ -457,8 +457,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-2860",
                   "name": "Height",
                   "type": "number",
@@ -915,8 +915,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0179,
+          "y": 0.1082,
           "uniqueID": "id-2939",
           "name": "Height",
           "type": "number",
@@ -950,8 +950,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-2946",
               "name": "Height",
               "type": "number",
@@ -2624,8 +2624,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0179,
+          "y": 0.1082,
           "uniqueID": "id-3245",
           "name": "Height",
           "type": "number",
@@ -2928,8 +2928,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1034,
-      "y": 0.4589,
+      "x": 0.1802,
+      "y": 0.5262,
       "uniqueID": "id-3301",
       "name": "Not in the Model",
       "topLevel": false,
@@ -4322,9 +4322,10 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.2538,
+      "x": 0.0179,
+      "y": 0.1731,
       "uniqueID": "id-5275",
+      "type": "number",
       "options": []
     }
   ],
