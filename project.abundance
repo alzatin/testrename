@@ -3780,8 +3780,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2228,
-          "y": 0.3722,
+          "x": 0.2567,
+          "y": 0.3963,
           "uniqueID": "id-3425",
           "name": "Pick 3 mm acrylic",
           "ioValues": [
@@ -3795,8 +3795,8 @@
         },
         {
           "atomType": "CutOrient",
-          "x": 0.422,
-          "y": 0.3926,
+          "x": 0.4273,
+          "y": 0.4033,
           "uniqueID": "id-3428",
           "name": "Cut Orient",
           "ioValues": [
@@ -3921,8 +3921,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2492,
-          "y": 0.4722,
+          "x": 0.1153,
+          "y": 0.9352,
           "uniqueID": "id-3447",
           "name": "Pick Linen",
           "ioValues": [
@@ -3951,8 +3951,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.422,
-          "y": 0.5222,
+          "x": 0.51,
+          "y": 0.5284,
           "uniqueID": "id-3453",
           "ioValues": [
             {
@@ -4000,8 +4000,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.422,
-          "y": 0.6519,
+          "x": 0.556,
+          "y": 0.671,
           "uniqueID": "id-3462",
           "ioValues": [
             {
@@ -4049,8 +4049,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.422,
-          "y": 0.7815,
+          "x": 0.4573,
+          "y": 0.7231,
           "uniqueID": "id-4644",
           "ioValues": [
             {
