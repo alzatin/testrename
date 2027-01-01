@@ -31,7 +31,7 @@
     {
       "atomType": "Input",
       "x": 0.0165,
-      "y": 0.0997,
+      "y": 0.1758,
       "uniqueID": "id-2444",
       "name": "Height",
       "type": "number",
@@ -2928,8 +2928,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1802,
-      "y": 0.5262,
+      "x": 0.2302,
+      "y": 0.4974,
       "uniqueID": "id-3301",
       "name": "Not in the Model",
       "topLevel": false,
@@ -4244,9 +4244,18 @@
                 0,
                 -1
               ]
+            },
+            {
+              "downwardFaceIndex": 2,
+              "faceCount": 4,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
             }
           ],
-          "orientationsForHashed": 2
+          "orientationsForHashed": 3
         },
         {
           "atomType": "CutLayout",
@@ -4261,13 +4270,11 @@
             },
             {
               "name": "Sheet Width",
-              "ioValue": 100,
-              "currentEquation": "100"
+              "ioValue": 100
             },
             {
               "name": "Sheet Height",
-              "ioValue": 100,
-              "currentEquation": "100"
+              "ioValue": 100
             },
             {
               "name": "Part Padding",
@@ -4282,40 +4289,8 @@
               "ioValue": 2
             }
           ],
-          "placements": [
-            [
-              {
-                "id": 1,
-                "rotate": 270,
-                "translate": {
-                  "x": 15.489999771118164,
-                  "y": 15.489999771118164
-                }
-              },
-              {
-                "id": 0,
-                "rotate": 240,
-                "translate": {
-                  "x": 48.83445358276367,
-                  "y": 53.55735397338867
-                }
-              }
-            ]
-          ],
-          "placementsVersion": 2,
-          "placedParts": "[[\"Socket holder\"],[\"Test Circle\"]]",
-          "placedSizes": [
-            [
-              60,
-              60,
-              0
-            ],
-            [
-              20,
-              20,
-              306.1467
-            ]
-          ]
+          "placements": [],
+          "placementsVersion": 2
         },
         {
           "atomType": "Export",
@@ -4601,7 +4576,7 @@
     {
       "atomType": "Input",
       "x": 0.0165,
-      "y": 0.1595,
+      "y": 0.2954,
       "uniqueID": "id-5275",
       "type": "number",
       "options": []
