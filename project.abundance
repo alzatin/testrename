@@ -3456,7 +3456,7 @@
         {
           "atomType": "FinishedDesign",
           "x": 0.05,
-          "y": 0.3105,
+          "y": 0.2303,
           "uniqueID": "id-3378",
           "name": "Finished Design"
         },
@@ -3604,7 +3604,7 @@
         {
           "atomType": "PickParts",
           "x": 0.273,
-          "y": 0.1798,
+          "y": 0.1649,
           "uniqueID": "id-3403",
           "name": "Pick 18 mm plywood",
           "ioValues": [
@@ -3619,7 +3619,7 @@
         {
           "atomType": "CutOrient",
           "x": 0.422,
-          "y": 0.1987,
+          "y": 0.1744,
           "uniqueID": "id-3406",
           "name": "Cut Orient",
           "ioValues": [
@@ -3662,7 +3662,7 @@
         {
           "atomType": "CutLayout",
           "x": 0.6155,
-          "y": 0.2315,
+          "y": 0.1908,
           "uniqueID": "id-3409",
           "name": "Cut Layout",
           "ioValues": [
@@ -3742,7 +3742,7 @@
         {
           "atomType": "Gcode",
           "x": 0.794,
-          "y": 0.2291,
+          "y": 0.1896,
           "uniqueID": "id-3417",
           "ioValues": [
             {
@@ -3781,7 +3781,7 @@
         {
           "atomType": "PickParts",
           "x": 0.2567,
-          "y": 0.2562,
+          "y": 0.2031,
           "uniqueID": "id-3425",
           "name": "Pick 3 mm acrylic",
           "ioValues": [
@@ -3796,7 +3796,7 @@
         {
           "atomType": "CutOrient",
           "x": 0.4273,
-          "y": 0.2593,
+          "y": 0.2047,
           "uniqueID": "id-3428",
           "name": "Cut Orient",
           "ioValues": [
@@ -3848,7 +3848,7 @@
         {
           "atomType": "CutLayout",
           "x": 0.608,
-          "y": 0.3153,
+          "y": 0.2327,
           "uniqueID": "id-3431",
           "name": "Cut Layout",
           "ioValues": [
@@ -3883,7 +3883,7 @@
         {
           "atomType": "Gcode",
           "x": 0.794,
-          "y": 0.3153,
+          "y": 0.2327,
           "uniqueID": "id-3439",
           "ioValues": [
             {
@@ -3922,7 +3922,7 @@
         {
           "atomType": "PickParts",
           "x": 0.1153,
-          "y": 0.4887,
+          "y": 0.3194,
           "uniqueID": "id-3447",
           "name": "Pick Linen",
           "ioValues": [
@@ -3937,7 +3937,7 @@
         {
           "atomType": "CutOrient",
           "x": 0.2953,
-          "y": 0.4887,
+          "y": 0.3194,
           "uniqueID": "id-5893",
           "name": "Cut Orient",
           "ioValues": [
@@ -3952,7 +3952,7 @@
         {
           "atomType": "CutLayout",
           "x": 0.4753,
-          "y": 0.4887,
+          "y": 0.3194,
           "uniqueID": "id-5896",
           "name": "Cut Layout",
           "ioValues": [
@@ -3987,7 +3987,7 @@
         {
           "atomType": "Export",
           "x": 0.6553,
-          "y": 0.4887,
+          "y": 0.3194,
           "uniqueID": "id-5904",
           "ioValues": [
             {
@@ -4021,7 +4021,7 @@
         {
           "atomType": "PickParts",
           "x": 0.27,
-          "y": 0.5749,
+          "y": 0.3625,
           "uniqueID": "id-5911",
           "name": "Pick Test Circle 2",
           "ioValues": [
@@ -4043,7 +4043,7 @@
         {
           "atomType": "Export",
           "x": 0.45,
-          "y": 0.5749,
+          "y": 0.3625,
           "uniqueID": "id-5914",
           "ioValues": [
             {
@@ -4077,63 +4077,7 @@
         {
           "atomType": "PickParts",
           "x": 0.27,
-          "y": 0.6612,
-          "uniqueID": "id-5921",
-          "name": "Pick Socket holder",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "madeBy": "Print",
-          "material": null,
-          "added": [
-            {
-              "name": "Socket holder",
-              "madeBy": "Print",
-              "material": "PETG"
-            }
-          ]
-        },
-        {
-          "atomType": "Export",
-          "x": 0.45,
-          "y": 0.6612,
-          "uniqueID": "id-5924",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "File Type",
-              "ioValue": "STEP",
-              "currentEquation": "STEP"
-            },
-            {
-              "name": "Resolution (dpi)",
-              "ioValue": 96
-            },
-            {
-              "name": "STL Tolerance",
-              "ioValue": 0.05
-            },
-            {
-              "name": "Part Name",
-              "ioValue": "Socket holder",
-              "currentEquation": "Socket holder"
-            }
-          ],
-          "type": null,
-          "resolution": 96,
-          "importIndex": 0,
-          "partName": "Socket holder"
-        },
-        {
-          "atomType": "PickParts",
-          "x": 0.27,
-          "y": 0.7475,
+          "y": 0.4489,
           "uniqueID": "id-5931",
           "name": "Pick Cable clip",
           "ioValues": [
@@ -4155,7 +4099,7 @@
         {
           "atomType": "Export",
           "x": 0.45,
-          "y": 0.7475,
+          "y": 0.4489,
           "uniqueID": "id-5934",
           "ioValues": [
             {
@@ -4189,63 +4133,7 @@
         {
           "atomType": "PickParts",
           "x": 0.27,
-          "y": 0.8337,
-          "uniqueID": "id-5941",
-          "name": "Pick Test Circle",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "madeBy": "Print",
-          "material": null,
-          "added": [
-            {
-              "name": "Test Circle",
-              "madeBy": "Print",
-              "material": "Plastic"
-            }
-          ]
-        },
-        {
-          "atomType": "Export",
-          "x": 0.45,
-          "y": 0.8337,
-          "uniqueID": "id-5944",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "File Type",
-              "ioValue": "STEP",
-              "currentEquation": "STEP"
-            },
-            {
-              "name": "Resolution (dpi)",
-              "ioValue": 96
-            },
-            {
-              "name": "STL Tolerance",
-              "ioValue": 0.05
-            },
-            {
-              "name": "Part Name",
-              "ioValue": "Test Circle",
-              "currentEquation": "Test Circle"
-            }
-          ],
-          "type": null,
-          "resolution": 96,
-          "importIndex": 0,
-          "partName": "Test Circle"
-        },
-        {
-          "atomType": "PickParts",
-          "x": 0.27,
-          "y": 0.92,
+          "y": 0.5352,
           "uniqueID": "id-5951",
           "name": "Pick Foot",
           "ioValues": [
@@ -4267,7 +4155,7 @@
         {
           "atomType": "Export",
           "x": 0.45,
-          "y": 0.92,
+          "y": 0.5352,
           "uniqueID": "id-5954",
           "ioValues": [
             {
@@ -4297,6 +4185,171 @@
           "resolution": 96,
           "importIndex": 0,
           "partName": "Foot"
+        },
+        {
+          "atomType": "PickParts",
+          "x": 0.27,
+          "y": 0.6352,
+          "uniqueID": "id-6653",
+          "name": "Pick Socket holder, Test Circle",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Print",
+          "material": null,
+          "added": [
+            {
+              "name": "Socket holder",
+              "madeBy": "Print",
+              "material": "PETG"
+            },
+            {
+              "name": "Test Circle",
+              "madeBy": "Print",
+              "material": "Plastic"
+            }
+          ],
+          "everyCopy": true
+        },
+        {
+          "atomType": "CutOrient",
+          "x": 0.45,
+          "y": 0.6352,
+          "uniqueID": "id-6656",
+          "name": "Cut Orient",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "orientations": [
+            {
+              "downwardFaceIndex": 4,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
+              "downwardFaceIndex": 2,
+              "faceCount": 4,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            }
+          ],
+          "orientationsForHashed": 2
+        },
+        {
+          "atomType": "CutLayout",
+          "x": 0.63,
+          "y": 0.6352,
+          "uniqueID": "id-6659",
+          "name": "Cut Layout",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Sheet Width",
+              "ioValue": 100,
+              "currentEquation": "100"
+            },
+            {
+              "name": "Sheet Height",
+              "ioValue": 100,
+              "currentEquation": "100"
+            },
+            {
+              "name": "Part Padding",
+              "ioValue": 10
+            },
+            {
+              "name": "Orientations",
+              "ioValue": 12
+            },
+            {
+              "name": "Search Time (minutes)",
+              "ioValue": 2
+            }
+          ],
+          "placements": [
+            [
+              {
+                "id": 1,
+                "rotate": 270,
+                "translate": {
+                  "x": 15.489999771118164,
+                  "y": 15.489999771118164
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 240,
+                "translate": {
+                  "x": 48.83445358276367,
+                  "y": 53.55735397338867
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2,
+          "placedParts": "[[\"Socket holder\"],[\"Test Circle\"]]",
+          "placedSizes": [
+            [
+              60,
+              60,
+              0
+            ],
+            [
+              20,
+              20,
+              306.1467
+            ]
+          ]
+        },
+        {
+          "atomType": "Export",
+          "x": 0.81,
+          "y": 0.6352,
+          "uniqueID": "id-6667",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Print sheet 1",
+              "currentEquation": "Print sheet 1"
+            }
+          ],
+          "type": "STEP",
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Print sheet 1"
         }
       ],
       "allConnectors": [
@@ -4328,22 +4381,17 @@
         {
           "ap2Name": "geometry",
           "ap1ID": "id-3378",
-          "ap2ID": "id-5921"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-3378",
           "ap2ID": "id-5931"
         },
         {
           "ap2Name": "geometry",
           "ap1ID": "id-3378",
-          "ap2ID": "id-5941"
+          "ap2ID": "id-5951"
         },
         {
           "ap2Name": "geometry",
           "ap1ID": "id-3378",
-          "ap2ID": "id-5951"
+          "ap2ID": "id-6653"
         },
         {
           "ap2Name": "geometry",
@@ -4412,23 +4460,28 @@
         },
         {
           "ap2Name": "geometry",
-          "ap1ID": "id-5921",
-          "ap2ID": "id-5924"
-        },
-        {
-          "ap2Name": "geometry",
           "ap1ID": "id-5931",
           "ap2ID": "id-5934"
         },
         {
           "ap2Name": "geometry",
-          "ap1ID": "id-5941",
-          "ap2ID": "id-5944"
+          "ap1ID": "id-5951",
+          "ap2ID": "id-5954"
         },
         {
           "ap2Name": "geometry",
-          "ap1ID": "id-5951",
-          "ap2ID": "id-5954"
+          "ap1ID": "id-6653",
+          "ap2ID": "id-6656"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6656",
+          "ap2ID": "id-6659"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-6659",
+          "ap2ID": "id-6667"
         }
       ],
       "fileTypeVersion": 1.1,
